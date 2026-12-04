@@ -7,7 +7,7 @@ Python · FastAPI · PostgreSQL · Cloud
 
 Construo APIs e serviços que escalam, e aprendo construindo.
 
-[LinkedIn](https://linkedin.com/in/SEU-USUARIO) · [E-mail](mailto:SEU@EMAIL.com)
+[LinkedIn](https://www.linkedin.com/in/raquel-dos-santos-castro-a337363a3/) · [E-mail](mailto:raquelcastrotech@gmail.com)
 
 </div>
 
