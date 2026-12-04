@@ -1,27 +1,48 @@
-<!--
-  Publicar em: github.com/Raquelscastro/Raquelscastro (repositório público com o mesmo nome do usuário)
-  Suba junto o arquivo banner.svg, na raiz do repositório.
-  TODO: trocar os links dos projetos pelos repositórios reais e adicionar o LinkedIn.
--->
-
 <div align="center">
-  <img src="banner.svg" alt="Raquel Castro, estagiária em desenvolvimento back-end" width="100%" />
+
+# Raquel Castro
+
+*Back-end Developer*
+Python · FastAPI · PostgreSQL · Cloud
+
+Construo APIs e serviços que escalam, e aprendo construindo.
+
+[LinkedIn](https://linkedin.com/in/SEU-USUARIO) · [E-mail](mailto:SEU@EMAIL.com)
+
 </div>
 
 <br>
 
-Estudante de *Análise e Desenvolvimento de Sistemas* (UCAM) e estagiária em back-end, participando da modernização de sistemas legados para microsserviços com Python, FastAPI e SQL Server.
-Explorando bancos de dados, nuvem, dados e IA. Em constante evolução.
+## Sobre
 
-### Projetos
+Estudante de Análise e Desenvolvimento de Sistemas e estagiária em back-end.
+Hoje participo da modernização de sistemas legados para microsserviços com Python, FastAPI e SQL Server.
+Também exploro APIs REST e integração com LLMs.
 
-**[Planner Service](https://github.com/Raquelscastro?tab=repositories)** · sistema multi-tenant para clínicas ocupacionais<br>
-<sub>Python · FastAPI · PostgreSQL · JWT</sub>
+## Stack
 
-**[LLM Triage API](https://github.com/Raquelscastro?tab=repositories)** · API open-source que classifica mensagens com IA<br>
-<sub>Python · FastAPI · Gemini API</sub>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,aws,docker,terraform,git,github,vscode&perline=10" alt="Stack" />
+</p>
 
-### Contato
+![SQL Server](https://img.shields.io/badge/SQL_Server-24292e?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-24292e?style=flat-square&logo=powerbi&logoColor=white)
 
-[![E-mail](https://img.shields.io/badge/E--mail-141E2B?style=flat-square&logo=gmail&logoColor=65A9FF)](mailto:raquelcastrotech@gmail.com)
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-141E2B?style=flat-square&logo=linkedin&logoColor=65A9FF)](https://www.linkedin.com/in/SEU-USUARIO) -->
+## Projetos
+
+| [*Planner Service](https://github.com/Raquelscastro/NOME-DO-REPO) | [LLM Triage API*](https://github.com/Raquelscastro/NOME-DO-REPO) |
+|:--|:--|
+| Sistema multi-tenant para clínicas ocupacionais. | API open-source que classifica mensagens com IA. |
+| Python FastAPI PostgreSQL JWT | Python FastAPI Gemini API |
+
+## Formação
+
+- Análise e Desenvolvimento de Sistemas, Universidade Cândido Mendes
+- Bootcamp de Inteligência Artificial, DIO
+- Introdução à Análise de Dados com Power BI
+
+<br>
+
+<div align="center">
+<sub>Sempre aprendendo, sempre construindo.</sub>
+</div>
