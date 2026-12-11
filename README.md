@@ -30,7 +30,7 @@ Também exploro APIs REST e integração com LLMs.
 
 ## Projetos
 
-| [*Planner Service](https://github.com/Raquelscastro/NOME-DO-REPO) | [LLM Triage API*](https://github.com/Raquelscastro/NOME-DO-REPO) |
+| [*Planner Service](https://github.com/Raquelscastro/NOME-DO-REPO) | [LLM Triage API*](https://github.com/Raquelscastro/triagem-llm-api) |
 |:--|:--|
 | Sistema multi-tenant para clínicas ocupacionais. | API open-source que classifica mensagens com IA. |
 | Python FastAPI PostgreSQL JWT | Python FastAPI Gemini API |
